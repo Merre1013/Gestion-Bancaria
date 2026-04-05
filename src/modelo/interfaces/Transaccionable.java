@@ -1,7 +1,7 @@
 
 package modelo.interfaces;
-import modelo.exception.CuentaBloqueadaException;
-import modelo.exception.SaldoInsuficienteException;
+import modelo.excepciones.CuentaBloqueadaException;
+import modelo.excepciones.SaldoInsuficienteException;
 
 
 public interface Transaccionable {
